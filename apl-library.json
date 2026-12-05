@@ -1,0 +1,20 @@
+{
+  "name": "bitmath",
+  "package": "bitmath",
+  "version": "1.0.0",
+  "title": "مكتبة bitmath — مكتبة bitmath للغة APL للغة APL",
+  "description": "مكتبة bitmath للغة APL. كلمات عربية للغة APL تلف حزمة bitmath.",
+  "entry": "bitmath_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bitmath"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bitmath"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bitmath"
+}
